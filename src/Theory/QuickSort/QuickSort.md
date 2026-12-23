@@ -23,6 +23,8 @@ For any subarray from index `low` to `high`:
 >
 > ![Quick Sort Partition Diagram](./images/diagram1.svg)
 
+========================================================================
+
 > ![Quick Sort Tree & Recursion Diagram](./images/diagram2.svg)
 
 ### Complete Visual Tree (Top-Down Partition + Bottom-Up Joining)
