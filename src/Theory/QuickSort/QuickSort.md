@@ -27,7 +27,7 @@ For any subarray from index `low` to `high`:
 
 > ![Quick Sort Tree & Recursion Diagram](./images/diagram2.svg)
 
-### Complete Visual Tree (Top-Down Partition + Bottom-Up Joining)
+### Complete Tracing Line by Line (Top-Down Partition )
 
 ```text
 Initial Array: [ 35,  80,  21,  64,  12,  90,  47, (50) ]
